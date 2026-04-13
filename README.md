@@ -27,7 +27,7 @@ A simple server-side rendered task management web application built using Django
 
 1. Clone repository
 
-git clone https://github.com/your-username/django-task-manager.git
+git clone https://github.com/Bharatha-07/django-task-manager.git
 
 2. Navigate into project
 
